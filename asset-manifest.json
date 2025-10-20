@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/uneeq-internship-social-media-CRUD-website-/static/css/main.7899f5c6.css",
+    "main.js": "/uneeq-internship-social-media-CRUD-website-/static/js/main.d222b1eb.js",
+    "index.html": "/uneeq-internship-social-media-CRUD-website-/index.html",
+    "main.7899f5c6.css.map": "/uneeq-internship-social-media-CRUD-website-/static/css/main.7899f5c6.css.map",
+    "main.d222b1eb.js.map": "/uneeq-internship-social-media-CRUD-website-/static/js/main.d222b1eb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7899f5c6.css",
+    "static/js/main.d222b1eb.js"
+  ]
+}
